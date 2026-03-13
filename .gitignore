@@ -1,0 +1,19 @@
+# Reference repo (do not commit)
+reference/
+
+# --- Project specific files ---
+AGENTS.md
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Python environments
+venv/
+.env/
